@@ -18,7 +18,7 @@ function Card(props){
 
                          <div className='absolute bottom-2 left-2  bg-black  rounded-xl text-pink-500 justify-center items-center'>{props.working}
                              </div>
-                <div className='flex justify-center items-center'>{props.Name}</div>
+                <div className='flex justify-center items-center text-res'>{props.Name}</div>
                     </div>
 {/*          <div className=' w-100 h-100  rounded-full bg-red-100'> */}
 {/*              <img className='w-full h-full object-cover' src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8cHJvZmVzc2lvbmFsfGVufDB8fDB8fHww" alt=" " /> */}
